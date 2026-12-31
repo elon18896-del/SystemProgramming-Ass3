@@ -1,7 +1,4 @@
-// Submitted by:
-// Name: <NAME 1>, ID: <ID 1>
-// Name: <NAME 2>, ID: <ID 2>
-
+//Alon Shnaiderman 213091473, Elon Sahalo 316143924
 package assig3_3;
 
 // Feeds tomatoes into the slicer machine until it is interrupted.
